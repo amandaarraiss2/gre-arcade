@@ -1,0 +1,248 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #fef9c3;
+  color: #422006;
+}
+
+#game {
+  margin-top: 40px;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+.game-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+button {
+  padding: 12px;
+  margin: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  background: white;
+  border: 2px solid #facc15;
+  border-radius: 8px;
+  color: #422006;
+}
+
+button:hover {
+  background: #fef08a;
+}
+
+.game-menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 500px;
+  margin: 24px auto 0;
+}
+
+.game-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  background: white;
+  border: 2px solid #facc15;
+  border-radius: 12px;
+}
+
+.game-choice-center {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
+.game-choice:hover {
+  background: #fef08a;
+}
+
+.game-emoji {
+  font-size: 64px;
+  line-height: 1;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-name {
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.game-header h2 {
+  margin: 0;
+}
+
+.scoreboard {
+  background: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.exit-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 800px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.match-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.match-item {
+  padding: 12px 16px;
+  background: white;
+  border: 2px solid #facc15;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.match-item:hover {
+  background: #fef08a;
+}
+
+#check-row {
+  margin-top: 16px;
+}
+
+.wrong-list {
+  margin-top: 16px;
+  text-align: left;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wrong-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.wrong-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(66, 32, 6, 0.2);
+}
+
+.round-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.poker-hand {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.poker-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  width: 100%;
+}
+
+.poker-card {
+  flex: 1;
+  min-width: 0;
+  max-width: 200px;
+  aspect-ratio: 1.4;
+  padding: 20px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.definition-label {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.definition {
+  font-size: 1.25rem;
+  margin: 8px 0;
+}
+
+.match-item {
+  padding: 14px 18px;
+  font-size: 1.1rem;
+}
+
+.dungeon-word {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  margin: 24px 0;
+  animation: dungeon-descend 0.6s ease-out;
+}
+
+.dungeon-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.dungeon-choices button {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+@keyframes dungeon-descend {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.9);
+  }
+  60% {
+    transform: translateY(4px) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
